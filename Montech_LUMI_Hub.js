@@ -12,7 +12,10 @@ export function Validate(endpoint) {
 	return endpoint.interface === 2 && endpoint.usage === 0x0091 && endpoint.usage_page === 0xFF1B;
 }
 export function ImageUrl() { return "https://assets.signalrgb.com/devices/default/misc/usb-drive-render.png"; }
-export function ConflictingProcesses() { return ["LUMI.exe"]; }
+export function ConflictingProcesses() {
+	return ["LUMI.exe", "Lumi.exe", "lumi.exe", "LUMI HUB.exe", "LumiHub.exe", "Montech LUMI.exe"];
+}
+export function AllowConflictBypass() { return false; }
 /* global
 shutdownColor:readonly
 LightingMode:readonly
