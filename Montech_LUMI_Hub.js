@@ -29,8 +29,8 @@ export function ControllableParameters() {
 		{property: "shutdownColor", group: "lighting", label: "Shutdown Color", description: "This color is applied to the device when the System or SignalRGB is shutting down", min: "0", max: "360", type: "color", default: "#000000"},
 		{property: "LightingMode", group: "lighting", label: "Lighting Mode", description: "Determines where the device's RGB comes from. Canvas pulls each individual LED from the active Effect, while Forced overrides all LEDs to a single color", type: "combobox", values: ["Canvas", "Forced"], default: "Canvas"},
 		{property: "forcedColor", group: "lighting", label: "Forced Color", description: "The color used when 'Forced' Lighting Mode is enabled", min: "0", max: "360", type: "color", default: "#009bde"},
-		{property: "port3Leds", group: "lighting", label: "Port 3 ARGB LED Count", description: "Number of LEDs on 3-pin ARGB Port 3 (0 to disable Port 3 subdevice)", step: "1", type: "number", min: "0", max: "320", default: "30"},
-		{property: "port4Leds", group: "lighting", label: "Port 4 ARGB LED Count", description: "Number of LEDs on 3-pin ARGB Port 4 (0 to disable Port 4 subdevice)", step: "1", type: "number", min: "0", max: "320", default: "30"},
+		{property: "port3Leds", group: "lighting", label: "Port 3 ARGB LED Count", description: "Number of LEDs on 3-pin ARGB Port 3 (0 to disable Port 3 subdevice)", step: "1", type: "number", min: "0", max: "320", default: "120"},
+		{property: "port4Leds", group: "lighting", label: "Port 4 ARGB LED Count", description: "Number of LEDs on 3-pin ARGB Port 4 (0 to disable Port 4 subdevice)", step: "1", type: "number", min: "0", max: "320", default: "120"},
 		{property: "hwBrightness", group: "lighting", label: "Port 3/4 Hardware Brightness", description: "Hardware brightness level for 3-pin ARGB Ports 3 & 4 (1-4)", step: "1", type: "number", min: "1", max: "4", default: "4"},
 	];
 }
